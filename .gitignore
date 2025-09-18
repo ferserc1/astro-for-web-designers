@@ -1,0 +1,28 @@
+[Ignorar archivos y carpetas comunes de macOS]
+.DS_Store
+.AppleDouble
+.LSOverride
+
+[Ignorar archivos y carpetas comunes de Windows]
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+[Ignorar dependencias y archivos de Node.js]
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+[Ignorar archivos de Astro]
+.astro/
+dist/
+
+[Ignorar archivos de entorno]
+.env
+.env.*
+
+[Ignorar archivos de configuración del editor]
+.vscode
